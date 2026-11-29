@@ -1,6 +1,6 @@
 {
   "note": "Per-match tactical breakdowns. Fields under `grounded` come from FotMob's match data and are never written by the LLM. Fields under `explained` are model commentary constrained to that data. `conceptsTaught` drives the lesson curriculum so it ramps instead of repeating.",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-29",
   "conceptsTaught": [
     "low-block",
     "shape-in-out",
@@ -20,9 +20,167 @@
     "xg-overperformance",
     "field-tilt",
     "third-man",
-    "line-breaking"
+    "line-breaking",
+    "press"
   ],
   "matches": [
+    {
+      "fixtureId": 5795525,
+      "date": "2026-11-29",
+      "grounded": {
+        "fixtureId": 5795525,
+        "source": "fotmob",
+        "sourceUrl": "https://www.fotmob.com/matches/manchester-city-vs-arsenal/2rhvvi#5795525",
+        "date": "2026-11-29",
+        "competition": "Premier League",
+        "round": "12",
+        "homeAway": "H",
+        "opponent": "Manchester City",
+        "opponentId": 8456,
+        "goalsFor": 2,
+        "goalsAgainst": 2,
+        "arsenalFormation": "4-2-3-1",
+        "opponentFormation": "4-2-3-1",
+        "arsenalCoach": "Mikel Arteta",
+        "opponentCoach": "Enzo Maresca",
+        "arsenalXI": [
+          "David Raya",
+          "Jurri\u00ebn Timber",
+          "Ezri Konsa",
+          "Gabriel",
+          "Riccardo Calafiori",
+          "Mikel Merino",
+          "Bruno Guimar\u00e3es",
+          "Noni Madueke",
+          "Martin \u00d8degaard",
+          "Christos Tzolis",
+          "Kai Havertz"
+        ],
+        "opponentXI": [
+          "Gianluigi Donnarumma",
+          "Matheus Nunes",
+          "Abdukodir Khusanov",
+          "Marc Gu\u00e9hi",
+          "Jo\u0161ko Gvardiol",
+          "Ayyoub Bouaddi",
+          "Elliot Anderson",
+          "Iliman Ndiaye",
+          "Enzo Fern\u00e1ndez",
+          "J\u00e9r\u00e9my Doku",
+          "Erling Haaland"
+        ],
+        "stats": {
+          "arsenal": {
+            "possession": 56,
+            "xg": 1.92,
+            "shots": 13,
+            "shotsOnTarget": 5,
+            "touchesInBox": 27,
+            "bigChances": 6,
+            "bigChancesMissed": 4,
+            "accuratePasses": 392,
+            "corners": 6,
+            "shotsInBox": 10,
+            "xgOpenPlay": 1.77,
+            "xgSetPlay": 0.16,
+            "xgot": 2.05,
+            "passesOppositionHalf": 231,
+            "tackles": 16,
+            "interceptions": 9,
+            "saves": 4,
+            "fouls": 18
+          },
+          "opponent": {
+            "possession": 44,
+            "xg": 1.1,
+            "shots": 15,
+            "shotsOnTarget": 5,
+            "touchesInBox": 28,
+            "bigChances": 1,
+            "bigChancesMissed": 0,
+            "accuratePasses": 307,
+            "corners": 3,
+            "shotsInBox": 10,
+            "xgOpenPlay": 0.87,
+            "xgSetPlay": 0.23,
+            "xgot": 1.38,
+            "passesOppositionHalf": 174,
+            "tackles": 13,
+            "interceptions": 7,
+            "saves": 4,
+            "fouls": 14
+          }
+        },
+        "goalscorers": [
+          {
+            "player": "Erling Haaland",
+            "minute": 34,
+            "team": "Manchester City",
+            "assist": "Jo\u0161ko Gvardiol"
+          },
+          {
+            "player": "Kai Havertz",
+            "minute": 40,
+            "team": "Arsenal",
+            "assist": "Mikel Merino"
+          },
+          {
+            "player": "Enzo Fern\u00e1ndez",
+            "minute": 48,
+            "team": "Manchester City",
+            "assist": "Ayyoub Bouaddi"
+          },
+          {
+            "player": "Jurri\u00ebn Timber",
+            "minute": 83,
+            "team": "Arsenal",
+            "assist": null
+          }
+        ],
+        "result": "D",
+        "shootout": null
+      },
+      "explained": {
+        "whatHappened": "Arsenal had more of the ball and made far more of the clear openings, but came away with a point. Haaland put City ahead on 34 minutes, Havertz levelled six minutes later from a Merino pass, and Enzo Fern\u00e1ndez put City back in front three minutes into the second half. Arsenal kept pushing and Jurri\u00ebn Timber got the equaliser on 83 minutes for 2-2.",
+        "opponentPlan": "Maresca set City up in a mirror 4-2-3-1, which meant Arsenal's build-up players had a direct opposite number in almost every area of the pitch \u2014 a shape designed to make easy passes hard to find. City conceded the ball willingly: Arsenal had 56% possession and 231 passes in the opposition half to City's 174, so the plan was clearly not to out-pass Arsenal but to stay compact, absorb, and strike. It worked twice \u2014 Gvardiol set up Haaland on 34 and Bouaddi set up Enzo Fern\u00e1ndez on 48 \u2014 and City actually had more total shots (15 to 13) and marginally more touches in the Arsenal box (28 to 27). Arsenal's answer was volume and quality of entry rather than volume of entry: the same number of shots inside the box (10 each) produced six big chances for Arsenal and just one for City.",
+        "keyMoment": "The 48th minute. Arsenal had just dragged themselves level through Havertz on 40 and would normally expect to come out of the interval with momentum; instead Bouaddi found Enzo Fern\u00e1ndez three minutes into the second half and Arsenal were chasing again. That goal reframed the last 40 minutes \u2014 Arsenal had to attack a team that was now happy to defend a lead, which is exactly the situation that produces six big chances and only two goals, until Timber finally forced the equaliser on 83.",
+        "nerdCorner": "Look at how evenly the box numbers split \u2014 10 shots inside the box each, 27 touches in the opposition box for Arsenal against 28 for City, five shots on target each, four saves each. By almost every volume measure this was a dead heat. The entire difference sits in the big chance column (6-1) and in the xG gap (1.92 to 1.10), which means Arsenal weren't getting into the box more often than City, they were getting into it in better condition \u2014 central, with the goalkeeper exposed, rather than from an angle under pressure. That is the signature of a side winning the ball high and attacking a scrambling defence, and it also explains the scoreline: a 6-1 big chance edge that yields a draw usually means one team converted a smaller sample efficiently. City's two goals came from assisted moves (Gvardiol to Haaland, Bouaddi to Enzo Fern\u00e1ndez) while Timber's 83rd-minute equaliser is listed with no assist \u2014 worth noting alongside Arsenal's 6-3 corner advantage, though the data doesn't tell us how that goal was created.",
+        "shape": {
+          "arsenalInPossession": "3-2-5",
+          "arsenalOutOfPossession": "4-4-2 mid block",
+          "plainEnglish": "On paper both teams lined up 4-2-3-1, but a formation is only the starting photograph \u2014 it changes the moment someone has the ball. With possession, an Arteta side like this usually leaves three players across the back, keeps two in front of them (here that would typically be Merino and Bruno Guimar\u00e3es, or one of them dropping while a full-back steps in), and pushes five players high across the final third so there is a body in every vertical lane. Without the ball it collapses back into two banks of four, with \u00d8degaard stepping up alongside Havertz to make a front two \u2014 so the same eleven players look like a completely different team depending on who has possession."
+        },
+        "lesson": {
+          "conceptId": "press",
+          "term": "Pressing / high press",
+          "level": 1,
+          "explain": "Pressing means hunting the ball high up the pitch rather than retreating and waiting for the opponent to come to you. The giveaway number here is passes in the opposition half: Arsenal 231, City 174 \u2014 Arsenal were doing their football in City's territory, and when you lose the ball there you are already close enough to win it straight back. The defensive numbers point the same way: Arsenal made 16 tackles and 9 interceptions to City's 13 and 7, meaning Arsenal were the team actively going after the ball rather than screening space. The reward shows in the chance quality \u2014 six big chances to one \u2014 because winning the ball 40 yards from goal gives you a disorganised defence to attack.",
+          "spotIt": "When an Arsenal player loses the ball in the opponent's half, count how many seconds pass before an Arsenal player challenges for it \u2014 under about five, and you are watching a press."
+        },
+        "statTranslations": [
+          {
+            "stat": "Big chances: Arsenal 6 | Manchester City 1",
+            "plain": "Arsenal created six genuinely good looks at goal to City's one \u2014 this is the number that tells you the draw flattered City most."
+          },
+          {
+            "stat": "xG 1.92 vs 1.10",
+            "plain": "Based on the quality of the attempts each side had, an average team would score roughly two from Arsenal's chances and one from City's \u2014 so the 2-2 is close to par for Arsenal and above par for City."
+          },
+          {
+            "stat": "Total shots: Arsenal 13 | Manchester City 15",
+            "plain": "City shot more often than Arsenal, which is why raw shot counts mislead \u2014 those 15 attempts contained only one big chance."
+          },
+          {
+            "stat": "Passes in opposition half: Arsenal 231 | Manchester City 174",
+            "plain": "Arsenal spent substantially more of the match playing inside City's half, which is the territorial story behind the 56% possession."
+          },
+          {
+            "stat": "xGOT 2.05 vs 1.38",
+            "plain": "Measured at the moment the shots were struck, Arsenal's on-target efforts were worth more than their chances were pre-shot \u2014 they hit their shots well, and City's goalkeeper's four saves are why that didn't become a win."
+          }
+        ]
+      }
+    },
     {
       "fixtureId": 6106259,
       "date": "2026-11-24",

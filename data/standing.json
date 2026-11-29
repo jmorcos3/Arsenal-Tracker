@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "competition": "Premier League",
   "position": 1,
-  "played": 11,
+  "played": 12,
   "wins": 9,
-  "draws": 1,
+  "draws": 2,
   "losses": 1,
-  "goalsFor": 17,
-  "goalsAgainst": 7,
+  "goalsFor": 19,
+  "goalsAgainst": 9,
   "goalDifference": 10,
-  "points": 28,
+  "points": 29,
   "form": [
     "W",
     "W",
     "W",
-    "W",
+    "D",
     "D"
   ]
 }

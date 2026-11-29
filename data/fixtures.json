@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "timezone": "America/New_York",
   "items": [
-    {
-      "fixtureId": 5795525,
-      "date": "2026-11-29",
-      "kickoffUtc": "2026-11-29T16:30:00.000Z",
-      "kickoffLocal": "Sun Nov 29, 11:30 AM EST",
-      "opponent": "Man City",
-      "opponentId": 8456,
-      "crestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8456.png",
-      "competition": "Premier League",
-      "homeAway": "H"
-    },
     {
       "fixtureId": 5795537,
       "date": "2026-12-02",
@@ -54,6 +43,17 @@
       "opponent": "Bournemouth",
       "opponentId": 8678,
       "crestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/8678.png",
+      "competition": "Premier League",
+      "homeAway": "H"
+    },
+    {
+      "fixtureId": 5795566,
+      "date": "2026-12-20",
+      "kickoffUtc": "2026-12-20T16:30:00.000Z",
+      "kickoffLocal": "Sun Dec 20, 11:30 AM EST",
+      "opponent": "Man United",
+      "opponentId": 10260,
+      "crestUrl": "https://images.fotmob.com/image_resources/logo/teamlogo/10260.png",
       "competition": "Premier League",
       "homeAway": "H"
     }
