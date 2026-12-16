@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-16T05:56:27+00:00",
+  "lastUpdated": "2026-12-16T21:02:58+00:00",
   "source": "Kalshi",
   "items": [
     {
       "competition": "Premier League",
-      "odds": 1.32,
-      "impliedProbability": 0.755,
+      "odds": 1.31,
+      "impliedProbability": 0.765,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXPREMIERLEAGUE-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxpremierleague",
-      "priceCents": 75.5,
-      "bidCents": 75,
-      "askCents": 76,
-      "openInterest": 580259.23,
+      "priceCents": 76.5,
+      "bidCents": 76,
+      "askCents": 77,
+      "openInterest": 580130.82,
       "lastUpdated": "2026-12-16"
     },
     {
@@ -27,21 +27,21 @@
       "priceCents": 11.5,
       "bidCents": 11,
       "askCents": 12,
-      "openInterest": 270690.41,
+      "openInterest": 270759.85,
       "lastUpdated": "2026-12-16"
     },
     {
       "competition": "FA Cup",
-      "odds": 5.13,
-      "impliedProbability": 0.195,
+      "odds": 5.0,
+      "impliedProbability": 0.2,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXFACUP-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxfacup",
-      "priceCents": 19.5,
-      "bidCents": 18,
+      "priceCents": 20.0,
+      "bidCents": 19,
       "askCents": 21,
-      "openInterest": 7656.43,
+      "openInterest": 7652.78,
       "lastUpdated": "2026-12-16"
     },
     {
@@ -60,11 +60,11 @@
     },
     {
       "competition": "Double (PL + UCL)",
-      "odds": 11.52,
-      "impliedProbability": 0.0868,
+      "odds": 11.37,
+      "impliedProbability": 0.088,
       "bestBookmaker": "Implied (product of the two Kalshi markets)",
       "source": "derived",
-      "priceCents": 8.68,
+      "priceCents": 8.8,
       "lastUpdated": "2026-12-16"
     }
   ],
@@ -551,11 +551,11 @@
     },
     {
       "date": "2026-12-16",
-      "Premier League": 0.755,
+      "Premier League": 0.765,
       "Champions League": 0.115,
-      "FA Cup": 0.195,
+      "FA Cup": 0.2,
       "Carabao Cup": 0.0,
-      "Double (PL + UCL)": 0.0868
+      "Double (PL + UCL)": 0.088
     }
   ]
 }
