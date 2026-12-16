@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-15T10:04:15+00:00",
+  "lastUpdated": "2026-12-16T05:56:27+00:00",
   "source": "Kalshi",
   "items": [
     {
       "competition": "Premier League",
-      "odds": 1.34,
-      "impliedProbability": 0.745,
+      "odds": 1.32,
+      "impliedProbability": 0.755,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXPREMIERLEAGUE-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxpremierleague",
-      "priceCents": 74.5,
-      "bidCents": 74,
-      "askCents": 75,
-      "openInterest": 578163.57,
-      "lastUpdated": "2026-12-15"
+      "priceCents": 75.5,
+      "bidCents": 75,
+      "askCents": 76,
+      "openInterest": 580259.23,
+      "lastUpdated": "2026-12-16"
     },
     {
       "competition": "Champions League",
@@ -27,22 +27,22 @@
       "priceCents": 11.5,
       "bidCents": 11,
       "askCents": 12,
-      "openInterest": 269149.97,
-      "lastUpdated": "2026-12-15"
+      "openInterest": 270690.41,
+      "lastUpdated": "2026-12-16"
     },
     {
       "competition": "FA Cup",
-      "odds": 4.65,
-      "impliedProbability": 0.215,
+      "odds": 5.13,
+      "impliedProbability": 0.195,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXFACUP-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxfacup",
-      "priceCents": 21.5,
-      "bidCents": 21,
-      "askCents": 22,
-      "openInterest": 8214.21,
-      "lastUpdated": "2026-12-15"
+      "priceCents": 19.5,
+      "bidCents": 18,
+      "askCents": 21,
+      "openInterest": 7656.43,
+      "lastUpdated": "2026-12-16"
     },
     {
       "competition": "Carabao Cup",
@@ -60,12 +60,12 @@
     },
     {
       "competition": "Double (PL + UCL)",
-      "odds": 11.67,
-      "impliedProbability": 0.0857,
+      "odds": 11.52,
+      "impliedProbability": 0.0868,
       "bestBookmaker": "Implied (product of the two Kalshi markets)",
       "source": "derived",
-      "priceCents": 8.57,
-      "lastUpdated": "2026-12-15"
+      "priceCents": 8.68,
+      "lastUpdated": "2026-12-16"
     }
   ],
   "history": [
@@ -548,6 +548,14 @@
       "FA Cup": 0.215,
       "Carabao Cup": 0.0,
       "Double (PL + UCL)": 0.0857
+    },
+    {
+      "date": "2026-12-16",
+      "Premier League": 0.755,
+      "Champions League": 0.115,
+      "FA Cup": 0.195,
+      "Carabao Cup": 0.0,
+      "Double (PL + UCL)": 0.0868
     }
   ]
 }
