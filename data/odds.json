@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T21:02:58+00:00",
+  "lastUpdated": "2026-12-17T17:55:07+00:00",
   "source": "Kalshi",
   "items": [
     {
@@ -13,8 +13,8 @@
       "priceCents": 76.5,
       "bidCents": 76,
       "askCents": 77,
-      "openInterest": 580130.82,
-      "lastUpdated": "2026-12-16"
+      "openInterest": 580050.46,
+      "lastUpdated": "2026-12-17"
     },
     {
       "competition": "Champions League",
@@ -27,22 +27,22 @@
       "priceCents": 11.5,
       "bidCents": 11,
       "askCents": 12,
-      "openInterest": 270759.85,
-      "lastUpdated": "2026-12-16"
+      "openInterest": 271164.1,
+      "lastUpdated": "2026-12-17"
     },
     {
       "competition": "FA Cup",
-      "odds": 5.0,
-      "impliedProbability": 0.2,
+      "odds": 5.13,
+      "impliedProbability": 0.195,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXFACUP-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxfacup",
-      "priceCents": 20.0,
-      "bidCents": 19,
+      "priceCents": 19.5,
+      "bidCents": 18,
       "askCents": 21,
-      "openInterest": 7652.78,
-      "lastUpdated": "2026-12-16"
+      "openInterest": 7722.45,
+      "lastUpdated": "2026-12-17"
     },
     {
       "competition": "Carabao Cup",
@@ -65,7 +65,7 @@
       "bestBookmaker": "Implied (product of the two Kalshi markets)",
       "source": "derived",
       "priceCents": 8.8,
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     }
   ],
   "history": [
@@ -554,6 +554,14 @@
       "Premier League": 0.765,
       "Champions League": 0.115,
       "FA Cup": 0.2,
+      "Carabao Cup": 0.0,
+      "Double (PL + UCL)": 0.088
+    },
+    {
+      "date": "2026-12-17",
+      "Premier League": 0.765,
+      "Champions League": 0.115,
+      "FA Cup": 0.195,
       "Carabao Cup": 0.0,
       "Double (PL + UCL)": 0.088
     }
