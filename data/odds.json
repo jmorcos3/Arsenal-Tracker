@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-19T17:03:01+00:00",
+  "lastUpdated": "2026-12-20T17:19:56+00:00",
   "source": "Kalshi",
   "items": [
     {
       "competition": "Premier League",
-      "odds": 1.3,
-      "impliedProbability": 0.77,
+      "odds": 1.32,
+      "impliedProbability": 0.755,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXPREMIERLEAGUE-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxpremierleague",
-      "priceCents": 77.0,
-      "bidCents": 76,
-      "askCents": 78,
-      "openInterest": 580978.28,
-      "lastUpdated": "2026-12-19"
+      "priceCents": 75.5,
+      "bidCents": 74,
+      "askCents": 77,
+      "openInterest": 581668.28,
+      "lastUpdated": "2026-12-20"
     },
     {
       "competition": "Champions League",
@@ -27,8 +27,8 @@
       "priceCents": 11.5,
       "bidCents": 11,
       "askCents": 12,
-      "openInterest": 271164.1,
-      "lastUpdated": "2026-12-19"
+      "openInterest": 271745.93,
+      "lastUpdated": "2026-12-20"
     },
     {
       "competition": "FA Cup",
@@ -42,7 +42,7 @@
       "bidCents": 18,
       "askCents": 21,
       "openInterest": 7767.57,
-      "lastUpdated": "2026-12-19"
+      "lastUpdated": "2026-12-20"
     },
     {
       "competition": "Carabao Cup",
@@ -60,12 +60,12 @@
     },
     {
       "competition": "Double (PL + UCL)",
-      "odds": 11.29,
-      "impliedProbability": 0.0886,
+      "odds": 11.52,
+      "impliedProbability": 0.0868,
       "bestBookmaker": "Implied (product of the two Kalshi markets)",
       "source": "derived",
-      "priceCents": 8.86,
-      "lastUpdated": "2026-12-19"
+      "priceCents": 8.68,
+      "lastUpdated": "2026-12-20"
     }
   ],
   "history": [
@@ -580,6 +580,14 @@
       "FA Cup": 0.195,
       "Carabao Cup": 0.0,
       "Double (PL + UCL)": 0.0886
+    },
+    {
+      "date": "2026-12-20",
+      "Premier League": 0.755,
+      "Champions League": 0.115,
+      "FA Cup": 0.195,
+      "Carabao Cup": 0.0,
+      "Double (PL + UCL)": 0.0868
     }
   ]
 }
