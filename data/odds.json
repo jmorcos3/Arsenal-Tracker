@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-24T18:43:50+00:00",
+  "lastUpdated": "2026-12-25T18:42:58+00:00",
   "source": "Kalshi",
   "items": [
     {
       "competition": "Premier League",
-      "odds": 1.29,
-      "impliedProbability": 0.775,
+      "odds": 1.27,
+      "impliedProbability": 0.785,
       "bestBookmaker": "Kalshi",
       "source": "kalshi",
       "marketTicker": "KXPREMIERLEAGUE-27-ARS",
       "marketUrl": "https://kalshi.com/markets/kxpremierleague",
-      "priceCents": 77.5,
-      "bidCents": 77,
-      "askCents": 78,
-      "openInterest": 581872.87,
-      "lastUpdated": "2026-12-24"
+      "priceCents": 78.5,
+      "bidCents": 78,
+      "askCents": 79,
+      "openInterest": 587822.5,
+      "lastUpdated": "2026-12-25"
     },
     {
       "competition": "Champions League",
@@ -27,8 +27,8 @@
       "priceCents": 11.5,
       "bidCents": 11,
       "askCents": 12,
-      "openInterest": 272562.69,
-      "lastUpdated": "2026-12-24"
+      "openInterest": 273522.88,
+      "lastUpdated": "2026-12-25"
     },
     {
       "competition": "FA Cup",
@@ -41,8 +41,8 @@
       "priceCents": 19.5,
       "bidCents": 18,
       "askCents": 21,
-      "openInterest": 8474.76,
-      "lastUpdated": "2026-12-24"
+      "openInterest": 8519.89,
+      "lastUpdated": "2026-12-25"
     },
     {
       "competition": "Carabao Cup",
@@ -60,12 +60,12 @@
     },
     {
       "competition": "Double (PL + UCL)",
-      "odds": 11.22,
-      "impliedProbability": 0.0891,
+      "odds": 11.08,
+      "impliedProbability": 0.0903,
       "bestBookmaker": "Implied (product of the two Kalshi markets)",
       "source": "derived",
-      "priceCents": 8.91,
-      "lastUpdated": "2026-12-24"
+      "priceCents": 9.03,
+      "lastUpdated": "2026-12-25"
     }
   ],
   "history": [
@@ -620,6 +620,14 @@
       "FA Cup": 0.195,
       "Carabao Cup": 0.0,
       "Double (PL + UCL)": 0.0891
+    },
+    {
+      "date": "2026-12-25",
+      "Premier League": 0.785,
+      "Champions League": 0.115,
+      "FA Cup": 0.195,
+      "Carabao Cup": 0.0,
+      "Double (PL + UCL)": 0.0903
     }
   ]
 }
