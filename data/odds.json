@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T18:42:58+00:00",
+  "lastUpdated": "2026-12-26T17:39:52+00:00",
   "source": "Kalshi",
   "items": [
     {
@@ -13,8 +13,8 @@
       "priceCents": 78.5,
       "bidCents": 78,
       "askCents": 79,
-      "openInterest": 587822.5,
-      "lastUpdated": "2026-12-25"
+      "openInterest": 589065.0,
+      "lastUpdated": "2026-12-26"
     },
     {
       "competition": "Champions League",
@@ -27,8 +27,8 @@
       "priceCents": 11.5,
       "bidCents": 11,
       "askCents": 12,
-      "openInterest": 273522.88,
-      "lastUpdated": "2026-12-25"
+      "openInterest": 273768.81,
+      "lastUpdated": "2026-12-26"
     },
     {
       "competition": "FA Cup",
@@ -41,8 +41,8 @@
       "priceCents": 19.5,
       "bidCents": 18,
       "askCents": 21,
-      "openInterest": 8519.89,
-      "lastUpdated": "2026-12-25"
+      "openInterest": 8519.55,
+      "lastUpdated": "2026-12-26"
     },
     {
       "competition": "Carabao Cup",
@@ -65,7 +65,7 @@
       "bestBookmaker": "Implied (product of the two Kalshi markets)",
       "source": "derived",
       "priceCents": 9.03,
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-26"
     }
   ],
   "history": [
@@ -623,6 +623,14 @@
     },
     {
       "date": "2026-12-25",
+      "Premier League": 0.785,
+      "Champions League": 0.115,
+      "FA Cup": 0.195,
+      "Carabao Cup": 0.0,
+      "Double (PL + UCL)": 0.0903
+    },
+    {
+      "date": "2026-12-26",
       "Premier League": 0.785,
       "Champions League": 0.115,
       "FA Cup": 0.195,
